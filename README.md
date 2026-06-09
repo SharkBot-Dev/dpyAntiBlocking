@@ -1,0 +1,2 @@
+# dpyAntiBlocking
+discord.pyでブロッキング処理をBotを止めずに実行できるようにするライブラリ
